@@ -15,3 +15,34 @@ main{min-width:0}.hero{position:relative;isolation:isolate;overflow:hidden;borde
 @media(max-width:800px){.nav.open{max-height:calc(100dvh - 65px);overflow-y:auto}.mobile-only{display:block}}
 .profile-image{display:block;width:100%;aspect-ratio:1.12;object-fit:cover;border-radius:12px;margin-bottom:21px}.publication-list{display:grid;gap:13px}.publication-entry{border-bottom:1px solid var(--line);padding:5px 0 16px}.publication-entry:last-child{border-bottom:0;padding-bottom:0}.publication-entry h3{font-size:1.05rem;line-height:1.5}.publication-entry p{font-size:14px;margin-top:7px}.entry-link{display:inline-block;color:var(--accent-ink);font-size:13px;font-weight:650;margin-top:8px;text-decoration:underline;text-underline-offset:3px}.entry-meta{display:block;font-size:12px;color:var(--muted);margin-bottom:4px}.sidebar .social-link{overflow-wrap:anywhere}.section p{overflow-wrap:anywhere}.publication-entry h3{overflow-wrap:anywhere}
 @media(max-width:800px){.profile-image{grid-row:1/4;margin:0;aspect-ratio:1}.sidebar-cv{grid-column:1/-1}.sidebar .social-link{grid-column:1/-1}}
+/* Fix Curriculum Vitae panel layout */
+.cv-panel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.cv-panel > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.cv-panel .sidebar-cv {
+    width: auto;
+    max-width: 100%;
+    flex: 0 0 auto;
+    padding: 12px 22px;
+}
+
+/* Responsive layout for mobile devices */
+@media (max-width: 600px) {
+    .cv-panel {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .cv-panel .sidebar-cv {
+        width: 100%;
+    }
+}
